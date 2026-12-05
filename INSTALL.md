@@ -94,7 +94,7 @@ From 1.9.0 MayiStore looks for a newer **published** release on GitHub when it s
 
 - **Signed macOS build and Linux AppImage.** The new version downloads in the background and is checked against the release's checksum (and, on macOS, the code signature). A strip at the top of the window then offers **Restart to update**. MayiStore never restarts by itself, and the button waits while an AI turn, an import, a batch, a Storage transfer or a synthetic data job is running. If you dismiss the strip, the update installs the next time you quit and start the app.
 - **Unsigned macOS build, Windows, Linux deb.** The strip says a new version is available and **Open the release page** opens it in your browser. Download and install it as you did the first time (on macOS, replace the app in Applications); your projects, keys and settings stay.
-- **About MayiStore** shows the update state and has **Check for updates**.
+- **About MayiStore** shows the update state and has **Check for updates**. From 1.10 it is in the menu: **MayiStore → About MayiStore** and **MayiStore → Check for Updates…** on macOS, **Help → About MayiStore** and **Help → Check for Updates…** on Windows and Linux; **Settings → About and updates** opens it too. In 1.9.0 open it from the command palette (Cmd/Ctrl+K, "About MayiStore"): the menu item there shows only the system's About panel.
 - A pre-release version (for example `1.10.0-beta.1`) is offered only to people who already run a pre-release.
 - A failed check (for example when you are offline) is written to the console log and tried again at the next check.
 
